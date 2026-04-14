@@ -1,0 +1,33 @@
+﻿{
+    "url": "https://www.ndnanalytics.com",
+    "brand_name": "NDN Analytics",
+    "date": "2026-04-14",
+    "geo_score": 42,
+    "scores": {
+        "ai_crawler_access": 85,
+        "technical_seo": 65,
+        "content_citability": 0,
+        "brand_authority": 15,
+        "llmstxt_presence": 0,
+        "schema_markup": 0
+    },
+    "findings": {
+        "robots_txt": { "status": "allowed" },
+        "security_headers": { "strict_transport_security": true, "content_security_policy": true },
+        "meta_tags": { "title": "NDN Analytics", "open_graph": true, "twitter_cards": true },
+        "content": { "word_count": 12, "has_ssr": false, "citability_score": 0 },
+        "llmstxt": { "exists": false },
+        "schema": { "detected": false },
+        "brand_mentions": { "youtube": false, "reddit": false, "wikipedia": false, "linkedin": false },
+        "sitemap": { "exists": true, "url_count": 31 },
+        "access_issues": { "pages_blocked": ["/products", "/blog", "/about"], "error_code": "403" }
+    },
+    "recommendations": [
+        { "priority": "P1", "action": "Fix 403 errors blocking AI crawlers", "effort": "Medium", "impact": "High" },
+        { "priority": "P1", "action": "Add 500+ words to homepage", "effort": "Low", "impact": "High" },
+        { "priority": "P1", "action": "Create YouTube channel", "effort": "Medium", "impact": "High" },
+        { "priority": "P2", "action": "Implement llms.txt", "effort": "Low", "impact": "Medium" },
+        { "priority": "P2", "action": "Add JSON-LD schema", "effort": "Medium", "impact": "Medium" },
+        { "priority": "P2", "action": "Build LinkedIn presence", "effort": "Low", "impact": "Medium" }
+    ]
+}
